@@ -157,6 +157,22 @@
     color: var(--text-3);
     word-break: keep-all;
   }
+  footer .aff {
+    margin-top: 8px;
+    padding-top: 8px;
+    border-top: 1px dashed var(--line-soft);
+  }
+  footer .aff a {
+    color: var(--text-2);
+    text-decoration: none;
+    border-bottom: 1px dotted var(--line);
+    font-weight: 600;
+  }
+  footer .aff a:hover, footer .aff a:focus-visible {
+    color: var(--up);
+    border-color: var(--up);
+    outline: none;
+  }
   @media (max-width: 680px) {
     .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
     .card { min-height: 104px; padding: 14px 14px 13px; }
@@ -217,7 +233,8 @@
   </main>
 
   <footer>
-    ㈜수오그룹 | 유사투자자문업 | 투자조언 아님 | 원금손실은 투자자 본인에게 귀속됩니다.
+    <div>㈜수오그룹 | 유사투자자문업 | 투자조언 아님 | 원금손실은 투자자 본인에게 귀속됩니다.</div>
+    <div class="aff">📈 차트 패턴·기술적 분석: <a href="https://altfins.com/?discountid=523" target="_blank" rel="noopener sponsored">altFINS</a> · ⚙️ 트레이딩 자동화·봇 빌더: <a href="https://gainium.io/?a=47359&aid=RichSignal" target="_blank" rel="noopener sponsored">Gainium</a> · 제휴 링크 · 투자 조언 아님 · 수수료 수취 가능</div>
   </footer>
 </div>
 </body>
