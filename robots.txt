@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 
+Sitemap: https://richsignal-kr.github.io/sitemap.xml
 Sitemap: https://richsignal-kr.github.io/futures-calc/sitemap.xml
