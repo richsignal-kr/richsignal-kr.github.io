@@ -203,6 +203,17 @@
     .card:hover, .card:focus-visible { transform: none; }
     .card:hover .arrow, .card:focus-visible .arrow { transform: none; }
   }
+  /* ---------- recommended partner tools (2027-01-02) ---------- */
+  .aff-tools { margin: 0 0 clamp(30px, 6vh, 48px); padding: 14px 14px 13px; background: var(--panel); border: 1px solid var(--line); border-radius: 14px; }
+  .aff-tools-head { display: flex; align-items: baseline; justify-content: space-between; gap: 4px 12px; flex-wrap: wrap; margin-bottom: 10px; }
+  .aff-tools-title { margin: 0; font-size: 12.5px; font-weight: 750; letter-spacing: -.01em; color: var(--text); }
+  .aff-tools-note { font-size: 11px; color: var(--text-3); }
+  .aff-tools-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  .aff-tools-grid a { display: block; padding: 9px 11px; background: var(--panel-2); border: 1px solid var(--line-soft); border-radius: 10px; color: var(--text-2); font-size: 12px; line-height: 1.45; text-decoration: none; transition: border-color .16s ease, color .16s ease; }
+  .aff-tools-grid a:hover, .aff-tools-grid a:focus-visible { color: var(--text); border-color: rgba(46,230,168,.45); outline: none; }
+  @media (max-width: 680px) { .aff-tools-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 420px) { .aff-tools-grid { grid-template-columns: 1fr; } }
+
 </style>
   <script defer src="https://cloud.umami.is/script.js" data-website-id="de4ddc92-da42-4a5b-83d4-d48beadf411c"></script>
 </head>
@@ -245,6 +256,24 @@
         <span class="label"><span>무료 매매일지 엑셀</span><span class="arrow" aria-hidden="true">→</span></span>
       </a>
     </nav>
+
+    <div class="aff-tools" aria-label="추천 트레이딩 도구">
+      <div class="aff-tools-head">
+        <h2 id="affToolsTitle" class="aff-tools-title">추천 트레이딩 도구</h2>
+        <span class="aff-tools-note">제휴 링크 · 투자 조언 아님 · 수수료 수취 가능</span>
+      </div>
+      <div class="aff-tools-grid">
+        <a data-umami-event="ctjournal-click" data-umami-event-placement="tools" data-link="ctjournal" href="https://ctjournal.dev/?ref=976c9vf4" target="_blank" rel="sponsored noopener noreferrer">CT Journal — 매매일지·백테스팅·AI 인사이트</a>
+        <a data-umami-event="novatrade-click" data-umami-event-placement="tools" data-link="novatrade" href="https://www.novatradejournal.com/r/richsignal-c2e4" target="_blank" rel="sponsored noopener noreferrer">NovaTrade — MT4·MT5·cTrader 자동 동기화 매매일지</a>
+        <a data-umami-event="airradar-click" data-umami-event-placement="tools" data-link="airradar" href="https://airradar.pro/?ref=RICHSIGNAL" target="_blank" rel="sponsored noopener noreferrer">Air Radar — 주식·코인·외환·원자재 실시간 시세와 AI 리서치</a>
+        <a data-umami-event="flow15m-click" data-umami-event-placement="tools" data-link="flow15m" href="https://flow15m.com/r/richsignal" target="_blank" rel="sponsored noopener noreferrer">Flow15m — BTC 15분 Kalshi vs Polymarket 터미널</a>
+        <a data-umami-event="candela-click" data-umami-event-placement="tools" data-link="candela" href="https://candelajournal.com/r/ocr1024kk/site" target="_blank" rel="sponsored noopener noreferrer">Candela Journal — CFD 트레이더용 매매일지·AI 코치</a>
+        <a data-umami-event="chartlabs-click" data-umami-event-placement="tools" data-link="chartlabs" href="https://chartlabs.co/go/ocr1024kk" target="_blank" rel="sponsored noopener noreferrer">ChartLabs — AI 트레이딩 차트·TradingView 대안</a>
+        <a data-umami-event="backtestingmax-click" data-umami-event-placement="tools" data-link="backtestingmax" href="https://www.backtestingmax.com/?ref=richsignal" target="_blank" rel="sponsored noopener noreferrer">BacktestingMax — TradingView 차트 전략 백테스팅</a>
+        <a data-umami-event="trdingai-click" data-umami-event-placement="tools" data-link="trdingai" href="https://trding.ai?via=richsignal" target="_blank" rel="sponsored noopener noreferrer">Trding.ai — TradingView 규칙 기반 셋업 지표</a>
+        <a data-umami-event="tickrivo-click" data-umami-event-placement="tools" data-link="tickrivo" href="https://tickrivo.com/r/5xd6k0va?sub=hub" target="_blank" rel="sponsored noopener noreferrer">Tickrivo — 백테스트·매매일지·프롭 심사 시뮬레이터</a>
+      </div>
+    </div>
   </main>
 
   <footer>
